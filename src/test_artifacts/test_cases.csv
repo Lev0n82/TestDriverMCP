@@ -1,0 +1,12 @@
+tc_id,title,test_type,priority,expected_result,first_name,last_name,email,password,phone,date_of_birth,province,accept_terms,confirm_password
+TC-001,Registration with Alice Smith,positive,normal,Successful registration and redirect to dashboard,Alice,Smith,test+001@mailinator.com,Passw0rd!,+14165551234,1990-05-12,ON,checked,Passw0rd!
+TC-002,Registration with Alice Smith,positive,normal,Successful registration and redirect to dashboard,Alice,Smith,test+002@mailinator.com,Passw0rd!,+14165551234,1990-05-12,ON,unchecked,Passw0rd!
+TC-003,Registration with Alice Smith,positive,normal,Successful registration and redirect to dashboard,Alice,Smith,test+003@mailinator.com,Passw0rd!,+14165551234,1990-05-12,QC,checked,Passw0rd!
+TC-004,Registration with Alice Smith,positive,normal,Successful registration and redirect to dashboard,Alice,Smith,test+004@mailinator.com,Passw0rd!,+14165551234,1990-05-12,QC,unchecked,Passw0rd!
+TC-005,Registration with Alice Smith,positive,normal,Successful registration and redirect to dashboard,Alice,Smith,test+005@mailinator.com,Passw0rd!,+14165551234,1990-05-12,BC,checked,Passw0rd!
+TC-006,Registration with Alice Smith,positive,normal,Successful registration and redirect to dashboard,Alice,Smith,test+006@mailinator.com,Passw0rd!,+14165551234,1990-05-12,BC,unchecked,Passw0rd!
+TC-007,Registration with Alice Smith,positive,normal,Successful registration and redirect to dashboard,Alice,Smith,test+007@mailinator.com,Passw0rd!,+14165551234,1990-05-12,AB,checked,Passw0rd!
+TC-008,Registration with Alice Smith,positive,normal,Successful registration and redirect to dashboard,Alice,Smith,test+008@mailinator.com,Passw0rd!,+14165551234,1990-05-12,AB,unchecked,Passw0rd!
+TC-N-01,Empty mandatory fields,negative,high,Inline validation messages for required fields,,,,,,,,,
+TC-N-02,Invalid email format,negative,high,Please enter a valid email address,,,invalid.email.format,,,,,,
+TC-N-03,Password mismatch,negative,high,Passwords do not match,,,,Passw0rd!,,,,,Different123!

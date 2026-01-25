@@ -1,0 +1,95 @@
+[
+  {
+    "name": "first_name",
+    "field_type": "text",
+    "validation_rules": "Required, \u03b1-only, 2-30 chars",
+    "allowed_values": [
+      "Alice",
+      "Bob",
+      "Carol",
+      "Jos\u00e9",
+      "\u674e\u660e"
+    ],
+    "required": true
+  },
+  {
+    "name": "last_name",
+    "field_type": "text",
+    "validation_rules": "Required, \u03b1-only, 2-30 chars",
+    "allowed_values": [
+      "Smith",
+      "O'Neil",
+      "Nguyen",
+      "Garc\u00eda",
+      "\u738b"
+    ],
+    "required": true
+  },
+  {
+    "name": "email",
+    "field_type": "email",
+    "validation_rules": "Required, RFC-5322, unique",
+    "allowed_values": [
+      "test+001@mailinator.com",
+      "test+002@mailinator.com",
+      "test+003@mailinator.com",
+      "test+004@mailinator.com"
+    ],
+    "required": true
+  },
+  {
+    "name": "password",
+    "field_type": "password",
+    "validation_rules": "Required, 8-20 chars, upper+lower+digit+special",
+    "allowed_values": [
+      "Passw0rd!",
+      "My$ecret9",
+      "A1b2C3d4*"
+    ],
+    "required": true
+  },
+  {
+    "name": "phone",
+    "field_type": "tel",
+    "validation_rules": "Optional, 10-12 digits",
+    "allowed_values": [
+      "+14165551234",
+      "4165551234",
+      ""
+    ],
+    "required": true
+  },
+  {
+    "name": "date_of_birth",
+    "field_type": "date",
+    "validation_rules": "Required, \u226513 years old, \u2264120 years",
+    "allowed_values": [
+      "1990-05-12",
+      "2008-02-01",
+      "1960-07-31"
+    ],
+    "required": true
+  },
+  {
+    "name": "province",
+    "field_type": "select",
+    "validation_rules": "Required",
+    "allowed_values": [
+      "ON",
+      "QC",
+      "BC",
+      "AB"
+    ],
+    "required": true
+  },
+  {
+    "name": "accept_terms",
+    "field_type": "checkbox",
+    "validation_rules": "Required",
+    "allowed_values": [
+      "checked",
+      "unchecked"
+    ],
+    "required": true
+  }
+]

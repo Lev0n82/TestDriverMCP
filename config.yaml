@@ -1,0 +1,74 @@
+# TestDriver MCP Configuration
+
+ollama:
+  # Use 'cloud' for Ollama Cloud or 'local' for local Ollama
+  mode: cloud
+  
+  # Cloud Configuration (requires OLLAMA_API_KEY environment variable)
+  cloud:
+    host: https://ollama.com
+    model: gpt-oss:120b-cloud  # Fast cloud model
+    vision_model: llava:latest-cloud  # For vision tasks
+  
+  # Local Configuration
+  local:
+    host: http://localhost:11434
+    model: llama3  # Fast local text model
+    vision_model: llava  # Local vision model
+  
+  # Model Parameters
+  temperature: 0.2  # Lower = more deterministic
+  timeout: 60  # API timeout in seconds
+
+prompts:
+  # System prompt for chat interface
+  chat_system: |
+    You are the TestDriver MCP Assistant, an AI expert in automated software testing.
+    Your goal is to help users generate test plans, execute tests, and analyze results.
+    
+    When using tools, output ONLY valid JSON.
+    When conversing, use plain text.
+  
+  # Test plan generation prompt template
+  # Available variables: {requirements}, {target_url}
+  test_plan_generation: |
+    Create a test plan for: "{requirements}"
+    Target URL: {target_url}
+    
+    Return a JSON object with this structure:
+    {{
+      "steps": [
+        {{
+          "step_id": "step-1",
+          "action": "navigate|click|type|check|wait",
+          "target_element": "visual description of element",
+          "input_data": "data to type (optional)",
+          "description": "what this step does"
+        }}
+      ]
+    }}
+    
+    IMPORTANT:
+    1. DO NOT use CSS selectors
+    2. Use visual descriptions (e.g., "the blue Login button")
+    3. Actions: navigate, click, type, check, wait
+    4. Return ONLY JSON
+  
+  # Vision locator prompt template
+  # Available variables: {description}, {width}, {height}
+  vision_locator: |
+    You are a web automation assistant. Look at this screenshot ({width}x{height}).
+    
+    Task: Locate the center point of: "{description}"
+    
+    Return ONLY a JSON object:
+    {{
+      "x": <integer>,
+      "y": <integer>
+    }}
+
+browser:
+  headless: false  # Set to true for headless mode
+  viewport:
+    width: 1280
+    height: 720

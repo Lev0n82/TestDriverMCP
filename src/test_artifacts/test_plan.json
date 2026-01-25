@@ -1,0 +1,31 @@
+{
+  "test_plan_id": "OP-STG-TP-20251115",
+  "title": "OpenSIMS Stage - Sign-Up & Registration",
+  "scope": [
+    "UI navigation to the Sign-Up page",
+    "Validation of every field on the registration form",
+    "Positive happy-path registration",
+    "Negative/validation-error scenarios"
+  ],
+  "test_objectives": [
+    "Ensure Sign-Up button redirects to correct registration URL",
+    "Verify form controls enforce business rules",
+    "Confirm new user creation with valid combinations"
+  ],
+  "environment": {
+    "stage_url": "https://stage.opensims.tcu.gov.on.ca",
+    "browsers": [
+      "Chrome 118+",
+      "Edge 124+",
+      "Firefox 123+"
+    ],
+    "os_matrix": [
+      "Windows 10/11",
+      "macOS 14",
+      "Ubuntu 22.04"
+    ]
+  },
+  "test_approach": "Automated pairwise combinatorial testing with AI vision validation",
+  "total_cases": 11,
+  "generated_at": "2025-11-15T08:56:52.683381"
+}

@@ -1,0 +1,9 @@
+{
+  "active": true,
+  "process_id": 42688,
+  "test_type": "live_loggingpython",
+  "script": "auto_execute_test.py",
+  "started_at": "2025-11-15T10:40:07.118300",
+  "url": "check_status.py",
+  "status": "launching"
+}
