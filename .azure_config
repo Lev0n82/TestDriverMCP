@@ -1,14 +1,1 @@
------ENCRYPTED AZURE CONFIG HERE-----
-
-(This file contains encrypted Azure DevOps credentials.
-It is encrypted using the key in .azure_key.
-Example structure when decrypted:
-{
-  "method": "pat",
-  "pat": {
-    "org_url": "https://dev.azure.com/your-org",
-    "token": "your-personal-access-token"
-  }
-})
-
-DO NOT commit your actual encrypted credentials to version control!
+-----ENCRYPTED AZURE CONFIGURATION HERE-----
