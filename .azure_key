@@ -1,6 +1,1 @@
 -----AZURE ENCRYPTION KEY HERE-----
-(This file should contain your Fernet encryption key for Azure credentials.
-Generate one using: python -c "from cryptography.fernet import Fernet; print(Fernet.generate_key().decode())"
-)
-
-DO NOT commit your actual key to version control!
