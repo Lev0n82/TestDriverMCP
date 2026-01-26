@@ -1,60 +1,49 @@
-# Environments
+# Sensitive credential files - NEVER commit these
+.azure_key
+.azure_config
 .env
-.env.local
-.env.*.local
-.env.test
-.env.production
-!.env.example
-!.env.template
 
-# Python
+# User-specific agent skills (NovelWeave unrelated content)
+.agent/skills/
+
+# Python cache
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
+*.py[cod]
+*$py.class
+*.so
 .Python
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
 *.egg-info/
-.installed.cfg
-*.egg
+dist/
+build/
 
-# Jupyter Notebook
-.ipynb_checkpoints
+# Virtual environments
+venv/
+.venv/
+.venv_indexer/
 
-# IDEs
+# IDE
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Database
-*.db
-*.sqlite3
-test_integration.db
-
-# Logs
-*.log
-logs/
-
 # OS
 .DS_Store
 Thumbs.db
 
-# Backups and temporary files
-backup_root/
-tmp/
-temp/
+# Test results
+.pytest_cache/
+htmlcov/
+.coverage
+test_results.json
+performance_results.json
 
-# Large/Duplicate directories (Verify if these should be included)
-testdriver-mcp-100percent-complete-v2.0/
+# Logs
+*.log
+server_output.log
+server_error.log
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
