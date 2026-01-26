@@ -1,24 +1,39 @@
-# Sensitive credential files - NEVER commit these
+# Sensitive credential files - NEVER commit these!
 .azure_key
 .azure_config
 .env
 
-# User-specific agent skills (NovelWeave unrelated content)
+# User-specific agent skills (NovelWeave - unrelated content)
 .agent/skills/
 
-# Python cache
+# Python
 __pycache__/
 *.py[cod]
 *$py.class
 *.so
 .Python
-*.egg-info/
-dist/
 build/
+develop-eggs/
+dist/
+downloads/
+egss/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
 
 # Virtual environments
 venv/
-.venv/
+ENV/
+env/
+.venv
 .venv_indexer/
 
 # IDE
@@ -26,17 +41,7 @@ venv/
 .idea/
 *.swp
 *.swo
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Test results
-.pytest_cache/
-htmlcov/
-.coverage
-test_results.json
-performance_results.json
+*~
 
 # Logs
 *.log
@@ -47,3 +52,23 @@ server_error.log
 *.db
 *.sqlite
 *.sqlite3
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test coverage
+htmlcov/
+.coverage
+.coverage.*
+
+# Playwright
+.ms-playwright/
+
+# Node
+node_modules/
+package-lock.json
+
+# Temporary files
+*.tmp
+*.temp
